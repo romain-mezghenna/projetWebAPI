@@ -37,7 +37,7 @@ exports.createToken = async (req,res) => {
         },
         process.env.JWT_SECRET_KEY,
         {
-            expiresIn : '100h',
+            expiresIn : '2h',
             subject: user.idUser.toString()
         })
 
